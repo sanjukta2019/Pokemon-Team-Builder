@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pokemon Team Builder</title>
+
+  <!-- Supabase JS v2 -->
+  <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+  <h1>Create Pokémon Team</h1>
+
+  <input id="teamName" placeholder="Team name" />
+
+  <h3>Select exactly 6 Pokémon</h3>
+  <div id="pokemonList"></div>
+
+  <button onclick="createTeam()">Create Team</button>
+
+  <h2>Teams Ranked by Power</h2>
+  <pre id="teamsOutput"></pre>
+
+  <button onclick="startBattle()">Start Battle (Enter Team IDs)</button>
+
+  <h2>Battle Output</h2>
+  <pre id="battleOutput"></pre>
+
+  <script src="app.js" defer></script>
+  <script src="battle.js" defer></script>
+</body>
+
+</html>
